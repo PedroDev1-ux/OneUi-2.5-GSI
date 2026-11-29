@@ -16,6 +16,7 @@ GSIs não foram feitas para ser flasheadas do jeito como um firmware normal
 # REQUISITOS
 • Celular com Snapdragon 4xx (ex: Moto E7 Plus)
 • Celular em que a stock ROM seja do Android 10 (VNDK v29)
+
 • Celular ter suporte para Project Treble (Android 7>> já começou a ter)
 ********************************************
 # ATENÇÃO
