@@ -35,6 +35,7 @@ Se quando você flasheou a GSI e botou fastboot -w e fastboot reboot no ADB e el
 # ABSURDAMENTE IMPORTANTE
 flashear apenas no Fastbootd usando o comando *fastboot reboot fastboot* no terminal do program-tool ou ADB quando a .img terminar de flashear, antes do fastboot -w e fastboot reboot, desative o vbmeta.img usando o comando *fastboot --disable-verity --disable-verification flash vbmeta vbmeta.img* e a vbmeta não vem com a GSI, precisa da vbmeta da stock rom (extraindo a stock rom e pegando a vbmeta e colocando dentro da pasta program-tool).
 e se o comando não funcionar coloque:
+
 • *fastboot --disable-verity --disable-verification flash vbmeta_a vbmeta.img*
 
 • *fastboot --disable-verity --disable-verification flash vbmeta_b vbmeta.img*
