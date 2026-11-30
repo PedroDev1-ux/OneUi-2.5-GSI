@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="one-ui-2.5-banner.jpg" alt="One UI 2.5 GSI Banner" width="100%">
+</p>
+
 # OneUi-2.5-GSI
 GSI da OneUI 2.5 para vários celulares com snapdragon 4xx que esteve no Android 10
 *******************************************
