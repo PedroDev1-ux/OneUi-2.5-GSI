@@ -21,11 +21,11 @@ a GSI foi feita em um firmware do SM-A0215F com ajuda da ErfanGSI e usada Xubunt
 GSIs não foram feitas para ser flasheadas do jeito como um firmware normal
 ********************************************
 # REQUISITOS
-## Celular com Snapdragon 4xx (ex: Moto E7 Plus)
+[x] Celular com Snapdragon 4xx (ex: Moto E7 Plus)
 
-## Celular em que a stock ROM seja do Android 10 (VNDK v29)
+[x] Celular em que a stock ROM seja do Android 10 (VNDK v29)
 
-## Celular ter suporte para Project Treble (Android 7>> já começou a ter)
+[x] Celular ter suporte para Project Treble (Android 7>> já começou a ter)
 ********************************************
 # ATENÇÃO
 Se quando você flasheou a GSI e botou fastboot -w e fastboot reboot no ADB e ele travou na Splash screen, provavelmente é normal, esperar 10 a 15 minutos para aparecer a bootanimation, se mesmo depois de 10 a 15 minutos continuar na Splash screen ou ir pro fastboot, quer dizer que a rom não subiu, não refaça o flash se isso acontecer, porque você já viu que não subiu, é porque o aparelho não é compatível ou tem algum problema que não seja o Project Treble.
