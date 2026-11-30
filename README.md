@@ -21,7 +21,7 @@ a GSI tá sendo feita em um firmware do SM-A715F com ajuda da ErfanGSI e Xubuntu
 GSIs não foram feitas para ser flasheadas do jeito como um firmware normal
 ********************************************
 # REQUISITOS
-- [x] Celular com Snapdragon 4xx (ex: Moto E7 Plus)
+- [x] Celular com Snapdragon 4xx - 7xx (ex: Moto E7 Plus)
 
 - [x] Celular em que a stock ROM seja do Android 10 (VNDK v29)
 
