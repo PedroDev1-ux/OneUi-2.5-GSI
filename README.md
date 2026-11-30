@@ -15,7 +15,7 @@ Não me responsabilizo por quaisquer danos, bricks ou uso indevido da GSI, apena
 ainda não testada
 ********************************************
 # INFORMAÇÃO
-a GSI foi feita em um firmware do SM-A0215F com ajuda da ErfanGSI e usada Xubuntu, não tem nada malicioso na .img
+a GSI tá sendo feita em um firmware do SM-A015F com ajuda da ErfanGSI e Xubuntu, não tem nada malicioso na .img
 ********************************************
 # IMPORTANTE
 GSIs não foram feitas para ser flasheadas do jeito como um firmware normal
