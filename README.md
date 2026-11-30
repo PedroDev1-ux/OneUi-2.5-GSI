@@ -12,7 +12,7 @@ GSI da OneUI 2.5 para vários celulares com snapdragon 4xx que esteve no Android
 Não me responsabilizo por quaisquer danos, bricks ou uso indevido da GSI, apenas disponibilizei pois não achei uma GSI universal essa one ui
 ********************************************
 # OBSERVAÇÃO:
-testado apenas em um Moto E7 Plus
+ainda não testada
 ********************************************
 # INFORMAÇÃO
 a GSI foi feita em um firmware do SM-A0215F com ajuda da ErfanGSI e usada Xubuntu, não tem nada malicioso na .img
