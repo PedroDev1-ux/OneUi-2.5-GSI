@@ -28,6 +28,8 @@ GSIs não foram feitas para ser flasheadas do jeito como um firmware normal
 - [x] Celular ter suporte para Project Treble (Android 8.0>> já começou a ter)
 
 - [x] Celular ser AB (ter partições dinâmicas) e arm64 (64 bits)
+
+- [x] O aparelho precisa aceitar GSI/Treble e ter partição compatível com GSI AB
 ********************************************
 # BUGS E FALHAS DA GSI
 - [x] brilho
