@@ -6,7 +6,7 @@
 
 *******************************************
 # OneUi-2.5-GSI
-GSI da OneUI 2.5 para vários celulares com snapdragon 4xx/6xx/7xx que esteve no Android 10
+GSI da OneUI 2.5 para vários celulares com partição dinâmica (AB), arm64 (64bits) e snapdragon 4xx/6xx/7xx que esteve no Android 10
 *******************************************
 # AVISO
 Não me responsabilizo por quaisquer danos, bricks ou uso indevido da GSI, apenas disponibilizei pois não achei uma GSI universal essa one ui
