@@ -6,7 +6,7 @@
 
 *******************************************
 # OneUi-2.5-GSI
-GSI da OneUI 2.5 para vários celulares com snapdragon 4xx que esteve no Android 10
+GSI da OneUI 2.5 para vários celulares com snapdragon 4xx/6xx/7xx que esteve no Android 10
 *******************************************
 # AVISO
 Não me responsabilizo por quaisquer danos, bricks ou uso indevido da GSI, apenas disponibilizei pois não achei uma GSI universal essa one ui
@@ -21,7 +21,7 @@ a GSI tá sendo feita em um firmware do SM-A715F com ajuda da ErfanGSI e Xubuntu
 GSIs não foram feitas para ser flasheadas do jeito como um firmware normal
 ********************************************
 # REQUISITOS
-- [x] Celular com Snapdragon 4xx - 7xx (ex: Moto E7 Plus)
+- [x] Celular com Snapdragon 4xx/6xx/7xx (ex: Moto E7 Plus)
 
 - [x] Celular em que a stock ROM seja do Android 10 (VNDK v29)
 
