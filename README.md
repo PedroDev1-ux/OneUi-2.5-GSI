@@ -29,6 +29,13 @@ GSIs não foram feitas para ser flasheadas do jeito como um firmware normal
 
 - [x] Celular ser AB (ter partições dinâmicas) e arm64 (64 bits)
 ********************************************
+# BUGS E FALHAS DA GSI
+- [x] brilho
+- [ ] câmera
+- [ ] áudio
+- [ ] bluetooth
+- [ ] microfone
+********************************************
 # ATENÇÃO
 Se quando você flasheou a GSI e botou fastboot -w e fastboot reboot no ADB e ele travou na Splash screen, provavelmente é normal, esperar 10 a 15 minutos para aparecer a bootanimation, se mesmo depois de 10 a 15 minutos continuar na Splash screen ou ir pro fastboot, quer dizer que a rom não subiu, não refaça o flash se isso acontecer, porque você já viu que não subiu, é porque o aparelho não é compatível ou tem algum problema que não seja o Project Treble.
 ********************************************
